@@ -10,7 +10,7 @@ O **FinanceLog** foi criado para exemplificar e aplicar os conceitos de planejam
 > <br>
 > Beatriz Pimenta de Camargo - <a href="mailto:10428378@mackenzista.com.br">10428378@mackenzista.com.br</a> - RA: 10428378 <br>
 > Fernanda Maffei Fabretti - <a href="mailto:10409067@mackenzista.com.br">10409067@mackenzista.com.br</a> - RA: 10409067
-[![channels4_banner (1)](https://github.com/user-attachments/assets/946e98dd-564c-4093-bf12-a2b49965aca5)](https://github.com/FinanceLog/FinanceLog/wiki)
+![channels4_banner](https://github.com/user-attachments/assets/1021f93c-13a9-486a-8c5c-80624679bb57)
 
 ## Sumário
 

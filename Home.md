@@ -14,8 +14,5 @@ O **FinanceLog** foi criado para exemplificar e aplicar os conceitos de planejam
 
 ## Sumário
 
-1. Introdução
-2. Funcionalidades
-3. Modelagem do Software
-4. Diagramas e Modelos
-5. Contato
+1. [TG1](https://github.com/FinanceLog/FinanceLog/wiki/TG1)
+

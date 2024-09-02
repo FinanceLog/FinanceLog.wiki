@@ -14,5 +14,5 @@ O **FinanceLog** foi criado para exemplificar e aplicar os conceitos de planejam
 
 ## Sumário
 
-1. [TG1](https://github.com/FinanceLog/FinanceLog/wiki/TG1)
+1. [TG1 ‐ Cenário de negócio, Concepção do sistema e Modelo de caso de uso](https://github.com/FinanceLog/FinanceLog/wiki/TG1)
 

@@ -14,8 +14,6 @@ O software de controle financeiro empresarial é destinado a empresas de pequeno
 
 <h2> 5️⃣ Identifique os principais critérios de qualidade para o produto: </h2>
 As necessidades específicas das pequenas e médias empresas exigem que o software ofereça todos os recursos necessários para o controle financeiro. A interface deve ser fácil de entender e usar, com instruções claras e suporte suficiente. O software deve funcionar de forma estável e eficiente, com tempos de resposta rápidos e baixa taxa de falhas. A criptografia e a autenticação seguras são necessárias para garantir que os dados sejam protegidos. O software também deve ser simples de atualizar e compatível com vários sistemas e dispositivos.
-
 <hr>
-
 <h1> Modelo de caso de uso </h1> 
 

@@ -14,6 +14,15 @@ O software de controle financeiro empresarial é destinado a empresas de pequeno
 
 <h2> 5️⃣ Identifique os principais critérios de qualidade para o produto: </h2>
 As necessidades específicas das pequenas e médias empresas exigem que o software ofereça todos os recursos necessários para o controle financeiro. A interface deve ser fácil de entender e usar, com instruções claras e suporte suficiente. O software deve funcionar de forma estável e eficiente, com tempos de resposta rápidos e baixa taxa de falhas. A criptografia e a autenticação seguras são necessárias para garantir que os dados sejam protegidos. O software também deve ser simples de atualizar e compatível com vários sistemas e dispositivos.
+
 <h1> Modelo de caso de uso </h1> 
+<h2> 1️⃣ Identificar casos de uso de negócio por ator (cumprir metas do usuário): </h2>
 <img src="https://github.com/user-attachments/assets/afd2defc-5b67-42e0-b3eb-7aba3159f105" alt="WhatsApp Image" style="max-width: 100%; height: auto;">
 
+<h2> 2️⃣ Descrever os casos de uso de forma resumida: </h2>
+
+<strong><u> Analisar dados financeiros: </u></strong> O gestor financeiro revisará e analisará os dados financeiros fornecidos pela equipe, com o objetivo de avaliar a saúde financeira da empresa. Esta análise envolve uma interpretação detalhada dos números e indicadores financeiros, permitindo identificar tendências, possíveis riscos e oportunidades de melhoria. A principal função é garantir que a empresa esteja em conformidade com seus objetivos financeiros e esteja preparada para tomar decisões informadas.
+
+<strong><u> Montar estratégias financeiras:</u></strong> Com base na análise dos dados financeiros, o gestor será responsável por formular e implementar estratégias financeiras adequadas para a empresa. Isso inclui a definição de metas financeiras, a criação de planos para atingir essas metas e a alocação de recursos de maneira eficaz. O gestor deve considerar as tendências do mercado, a situação econômica e as necessidades específicas da empresa para garantir que as estratégias estejam alinhadas com os objetivos gerais da organização.
+
+<strong><u>Propor melhorias no gerenciamento financeiro:</u></strong> O gestor financeiro deve observar não apenas os dados financeiros, mas também o desempenho da equipe e os processos financeiros em vigor. Com base nessas observações, ele deve identificar áreas que necessitam de melhorias, seja em termos de eficiência, produtividade ou processos. O gestor será responsável por propor e implementar melhorias que visem otimizar o gerenciamento financeiro, como ajustes nos procedimentos, treinamentos para a equipe ou novas ferramentas e tecnologias para apoiar a equipe na realização de suas funções de maneira mais eficaz.

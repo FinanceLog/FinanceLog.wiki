@@ -1,4 +1,4 @@
-<h1> Cenário de negócio, Concepção do sistema e Modelo de caso de uso </h1> 
+<h1> Cenário de negócio e  Concepção do sistema </h1> 
 
 <h2> 1️⃣ O problema ou oportunidade percebida: </h2>
 A maioria dos softwares financeiros para pequenas e médias empresas tem preços altos, pouca personalização, e relatórios e análises inadequados. Esses são os problemas que o FinanceLog resolve, oferecendo uma solução acessível, com mais flexibilidade na personalização e recursos sofisticados, como relatórios e gráficos detalhados. Além disso, fornece um sistema confiável e adaptado às necessidades das empresas, sem comprometer o orçamento, e protegendo os dados financeiros.

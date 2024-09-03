@@ -37,3 +37,6 @@ As necessidades específicas das pequenas e médias empresas exigem que o softwa
 <h3> Fluxo principal: </h3>
 <img src="https://github.com/user-attachments/assets/f135796d-79ff-477b-ae3e-22f0aef86a65" alt="Fluxo Principal" style="max-width: 100%; height: auto;">
 
+<h3> Fluxo alternativo: </h3>
+<img src="https://github.com/user-attachments/assets/21bfdbb3-72ae-40c1-b17a-bc724cdc73f7" alt="Fluxo Alternativo" style="max-width: 100%; height: auto;">
+

@@ -35,4 +35,5 @@ As necessidades específicas das pequenas e médias empresas exigem que o softwa
 <h3> Especificação caso de uso: </h3>
 <img src="https://github.com/user-attachments/assets/77813b20-0d3f-4aa9-a3b5-80e7b6990057" alt="Especificacao Casode Uso" style="max-width: 100%; height: auto;">
 <h3> Fluxo principal: </h3>
+<img src="https://github.com/user-attachments/assets/f135796d-79ff-477b-ae3e-22f0aef86a65" alt="Fluxo Principal" style="max-width: 100%; height: auto;">
 

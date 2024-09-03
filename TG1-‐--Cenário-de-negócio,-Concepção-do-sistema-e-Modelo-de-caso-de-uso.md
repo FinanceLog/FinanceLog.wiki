@@ -32,3 +32,6 @@ As necessidades específicas das pequenas e médias empresas exigem que o softwa
 
 
 <h2> 3️⃣ Descrever 1 caso de uso crítico/mais importante do sistema de forma completa: </h2>
+<h3> ⚠️ Especificação caso de uso: </h3>
+<img src="https://github.com/user-attachments/assets/77813b20-0d3f-4aa9-a3b5-80e7b6990057" alt="Especificacao Casode Uso" style="max-width: 100%; height: auto;">
+

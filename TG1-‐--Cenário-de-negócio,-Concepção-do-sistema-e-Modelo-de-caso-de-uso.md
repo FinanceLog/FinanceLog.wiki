@@ -18,7 +18,7 @@ As necessidades específicas das pequenas e médias empresas exigem que o softwa
 <h1> Modelo de caso de uso </h1> 
 
 <h2> 1️⃣ Identificar casos de uso de negócio por ator (cumprir metas do usuário): </h2>
-<img src="https://github.com/user-attachments/assets/62619f3b-87c6-417e-ae86-b3593c66ed64" alt="WhatsApp Image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/e364e1ff-0adc-4177-8c21-8e3e06bc5506" alt="Atores_e_Acoes" style="max-width: 100%; height: auto;">
 
 <h2> 2️⃣ Descrever os casos de uso de forma resumida: </h2>
 
@@ -33,10 +33,16 @@ As necessidades específicas das pequenas e médias empresas exigem que o softwa
 
 <h2> 3️⃣ Descrever 1 caso de uso crítico/mais importante do sistema de forma completa: </h2>
 <h3> Especificação caso de uso: </h3>
-<img src="https://github.com/user-attachments/assets/77813b20-0d3f-4aa9-a3b5-80e7b6990057" alt="Especificacao Casode Uso" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/ded40eca-1118-4774-80fd-05ca11959b6a" alt="EspecificacaoCasodeUso" style="max-width: 100%; height: auto;">
+
 <h3> Fluxo principal: </h3>
-<img src="https://github.com/user-attachments/assets/f135796d-79ff-477b-ae3e-22f0aef86a65" alt="Fluxo Principal" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/82c9159f-2798-4613-8d8a-118bcca48850" alt="FluxoPrincipal" style="max-width: 100%; height: auto;">
 
 <h3> Fluxo alternativo: </h3>
-<img src="https://github.com/user-attachments/assets/21bfdbb3-72ae-40c1-b17a-bc724cdc73f7" alt="Fluxo Alternativo" style="max-width: 100%; height: auto;">
+Nesse cenário não teria um fluxo alternativo, apenas um fluxo de exceção.
 
+<h3> Fluxo de exceção: </h3>
+
+<img src="https://github.com/user-attachments/assets/f5ad17f3-e29f-4587-a9be-ede38cf63405" alt="FluxoExceção" style="max-width: 100%; height: auto;">
+
+<h3> 4️⃣ Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1: </h3>

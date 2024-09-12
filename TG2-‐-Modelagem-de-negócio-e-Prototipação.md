@@ -11,6 +11,11 @@
 
 <h1> Prototipação </h1>
 
+<p>Link do protótipo de navegação (Consulor financeiro) -  </p>
+</p>Link do protótipo de navegação (Gestor financeiro) -  </p>
+</p><br>Link do protótipo de navegação (Funcionário financeiro) -  </p>
+
+
 <h3> Tela Inicial </h3>
 
 <p> Após a empresa adquirir o serviço FinanceLog, todos os membros do time financeiro, incluindo consultores, gestores e funcionários, receberão um ID único, um e-mail (exemplo: id@financelog.com.br) e uma senha. Ao abrir o programa, haverá um prompt para que a pessoa insira essas credenciais e acesse os serviços. </p>

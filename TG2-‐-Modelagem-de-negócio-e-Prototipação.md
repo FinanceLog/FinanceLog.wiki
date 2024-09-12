@@ -51,6 +51,13 @@ Quando um consultor cria um orçamento e faz anotações, essas anotações são
   <img src="https://github.com/user-attachments/assets/4cc5b56f-7206-4984-9c16-4c25f5e89112" alt="Visualização do Orçamento"/>
 </a>
 
+<h3> Conversas </h3>
 
+<p> Nesta tela, é exibido um painel com todos os chats. O consultor pode se comunicar com todos os gestores financeiros da empresa através dessas conversas. Essa funcionalidade permite discutir possíveis melhorias no setor, fornecer feedbacks e abordar outros tópicos relevantes. A comunicação interna da equipe financeira é facilitada, promovendo uma troca de informações mais eficaz e dinâmica. </P>
+
+
+<a href="https://github.com/user-attachments/assets/68ab63ab-eb39-4c8e-ab30-bbdb2a347a1d">
+  <img src="https://github.com/user-attachments/assets/68ab63ab-eb39-4c8e-ab30-bbdb2a347a1d" alt="Menu Melhoria"/>
+</a>
 
 

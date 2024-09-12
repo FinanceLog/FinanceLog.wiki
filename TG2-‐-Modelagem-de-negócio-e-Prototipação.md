@@ -39,8 +39,8 @@
 
 Quando um consultor cria um orçamento e faz anotações, essas anotações são automaticamente visíveis para outros gestores e consultores. Se o consultor decidir deletar o documento, a exclusão será aplicada para todos os usuários do sistema, não apenas para o consultor que realizou a ação. Caso o gestor exclua o documento, a alteração será restrita apenas ao seu próprio acesso.</p>
 
-<a href="https://github.com/user-attachments/assets/e9b9f999-2853-4645-9fac-781b1740b3cb">
-  <img src="https://github.com/user-attachments/assets/e9b9f999-2853-4645-9fac-781b1740b3cb" alt="Menu Orçamento" />
+<a href="https://github.com/user-attachments/assets/fc13445e-7f0a-4466-a9f5-adef3c3d0fec">
+  <img src="https://github.com/user-attachments/assets/fc13445e-7f0a-4466-a9f5-adef3c3d0fec" alt="WhatsApp Image 2024-09-12 at 16 21 12"/>
 </a>
 
 <h3> Visualização do Orçamento </h3>

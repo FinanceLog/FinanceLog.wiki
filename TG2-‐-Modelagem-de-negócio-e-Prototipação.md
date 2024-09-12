@@ -100,6 +100,14 @@ No exemplo mostrado, um relatório geral da equipe foi enviado por outro gestor 
   <img src="https://github.com/user-attachments/assets/804f6245-f94a-4252-baa4-33fae01a4f7e" alt="Exemplo de Relatório de Transação"/>
 </a>
 
+<h3> Visualização do Documento </h3>
 
+<p> Nesta tela, quando o gestor abre um documento do menu de gerenciamento, ele tem a capacidade de adicionar anotações diretamente no relatório. No exemplo mostrado, o gestor recebeu um relatório de outro gestor que identificou um problema em seu squad e está buscando uma solução. O gestor está fazendo uma análise detalhada do relatório e adicionou uma anotação sugerindo que talvez um treinamento seja uma solução interessante para o problema identificado.
+
+Isso permite uma comunicação eficaz e a colaboração entre gestores, facilitando a troca de ideias e a resolução de problemas dentro da equipe. O gestor pode salvar suas anotações e revisar o relatório conforme necessário para garantir que a solução proposta seja a mais adequada.</p>
+
+<a href="https://github.com/user-attachments/assets/a2319ca1-51eb-4c6a-8b05-31ef8962b927">
+  <img src="https://github.com/user-attachments/assets/a2319ca1-51eb-4c6a-8b05-31ef8962b927" alt="Gerenciamento de Relatórios" />
+</a>
 
 

@@ -25,7 +25,7 @@
   <img src="https://github.com/user-attachments/assets/15555ab3-b49b-4695-8a26-419fd7e90ba9" alt="WhatsApp Image 2024-09-12 at 15 43 04"/>
 </a>
 
-<h3> Grafíco Pendente </h3>
+<h3> Grafícos Pendente </h3>
 
 <p> Nesta tela, é exibido um exemplo de um gráfico gerado pelos funcionários e enviado para análise. O gestor pode adicionar anotações diretamente no gráfico e, em seguida, enviar o relatório. O sistema gerará automaticamente um relatório com base na análise e nas anotações feitas pelo gestor. As anotações serão salvas automaticamente. Caso o gestor decida deletar a análise, ela continuará disponível para ser revisada e analisada em outro momento. </p>
 

@@ -73,3 +73,33 @@ Quando um consultor cria um orçamento e faz anotações, essas anotações são
 <a href="https://github.com/user-attachments/assets/3ed3795b-c50a-46c4-876d-6fe956c7bfc7">
   <img src="https://github.com/user-attachments/assets/3ed3795b-c50a-46c4-876d-6fe956c7bfc7" alt="Conversas Abertas" />
 </a>
+
+<h3> Relatório e Transações Pendentes </h3>
+
+<p> Nesta tela, são exibidos relatórios e transações pendentes que foram realizados pela sua equipe e enviados para sua aprovação. Você pode revisar cada relatório e transação e, com base na sua análise, aprovar ou recusar as transações. A imagem exemplifica uma situação onde um membro do seu squad enviou um relatório de uma transação financeira, que está aguardando a análise do seu gestor. Esta funcionalidade garante que você tenha controle sobre os documentos e transações antes de sua finalização, assegurando que todas as informações estejam corretas e de acordo com as políticas da empresa. </P>
+
+<a href="https://github.com/user-attachments/assets/daeeb4f8-8193-4c10-8979-c21f1941f4a9">
+  <img src="https://github.com/user-attachments/assets/daeeb4f8-8193-4c10-8979-c21f1941f4a9" alt="Relatórios e Transações Pendentes"/>
+</a>
+
+<h3> Exemplo de Transação solicitada </h3>
+
+<p> Nesta tela, é exibida a visão do gestor ao abrir um relatório de transação. O documento inclui uma descrição indicando o membro que enviou a solicitação. O gestor tem a opção de revisar o relatório e decidir se aprova ou recusa a transação. Após a decisão, o gestor pode enviar a aprovação ou recusa de volta para quem solicitou a transação, garantindo que o processo de validação e controle financeiro seja eficaz e transparente. </P>
+
+<a href="https://github.com/user-attachments/assets/f6415986-a2dc-4e70-8ab4-31900fbba18e">
+  <img src="https://github.com/user-attachments/assets/f6415986-a2dc-4e70-8ab4-31900fbba18e" alt="Relatórios e Transações Pendentes"/>
+</a>
+
+<h3> Gerenciamento de Relatórios </h3>
+
+<p> Nesta tela, o gestor pode gerenciar todos os relatórios que aprovou, bem como aqueles que foram automaticamente gerados pelo sistema a partir dos gráficos salvos. O gestor tem a opção de revisar, salvar ou excluir os relatórios conforme necessário.
+
+No exemplo mostrado, um relatório geral da equipe foi enviado por outro gestor para sua aprovação. Como o relatório foi aprovado, ele agora está na aba de gerenciamento do gestor. O gestor pode acessar este documento para revisá-lo novamente, analisar o que foi considerado e decidir se há necessidade de mais ajustes ou ações. </P>
+
+<a href="https://github.com/user-attachments/assets/804f6245-f94a-4252-baa4-33fae01a4f7e">
+  <img src="https://github.com/user-attachments/assets/804f6245-f94a-4252-baa4-33fae01a4f7e" alt="Exemplo de Relatório de Transação"/>
+</a>
+
+
+
+

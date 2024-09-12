@@ -1,3 +1,14 @@
+<h1> Modelo de Domínio </h1>
+<h2> Modelagem de domínio do projeto </h2>
+
+<a href="https://github.com/user-attachments/assets/92173230-3fc8-4642-8d99-64943e2a1f75">
+  <img src="https://github.com/user-attachments/assets/92173230-3fc8-4642-8d99-64943e2a1f75" alt="Modelo Dominio"/>
+</a>
+
+<h2> Descrição de como a modelagem foi realizada </h2>
+
+<p> A modelagem das classes de domínio foi definida com base na análise dos modelos de casos de uso e suas descrições resumidas, que foram criadas durante a etapa do TG1. </p>
+
 <h1> Prototipação </h1>
 
 <h3> Tela Inicial </h3>

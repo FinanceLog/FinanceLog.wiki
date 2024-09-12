@@ -28,16 +28,16 @@
 
 <p> Neste menu menor, serão exibidos os gráficos que os funcionários financeiros enviarão para análise dos gestores, que são os chefes de cada squad. Após a análise e o salvamento dos dados pelos gestores, o sistema gerará automaticamente um relatório baseado no gráfico analisado. Esse relatório será então armazenado na aba de gerenciamento de relatórios. </p>
 
-<a href="https://github.com/user-attachments/assets/15555ab3-b49b-4695-8a26-419fd7e90ba9">
-  <img src="https://github.com/user-attachments/assets/15555ab3-b49b-4695-8a26-419fd7e90ba9" alt="WhatsApp Image 2024-09-12 at 15 43 04"/>
+<a href="https://github.com/user-attachments/assets/5338a228-6e7e-48d1-8489-941009aa321f">
+  <img src="https://github.com/user-attachments/assets/5338a228-6e7e-48d1-8489-941009aa321f" alt="Relatório e Anotações"/>
 </a>
 
 <h3> Gráficos Pendentes </h3>
 
 <p> Nesta tela, é exibido um exemplo de um gráfico gerado pelos funcionários e enviado para análise. O gestor pode adicionar anotações diretamente no gráfico e, em seguida, enviar o relatório para seu squad. O sistema gerará automaticamente um relatório com base na análise e nas anotações feitas pelo gestor. As anotações serão salvas automaticamente. Caso o gestor decida deletar a análise, ela continuará disponível para ser revisada e analisada em outro momento. </p>
 
-<a href="https://github.com/user-attachments/assets/8987cd68-fc70-4df8-9ce7-3fb49bc4107b">
-  <img src="https://github.com/user-attachments/assets/8987cd68-fc70-4df8-9ce7-3fb49bc4107b" alt="Novo Gráfico"/>
+<a href="https://github.com/user-attachments/assets/10a41195-7704-419e-b429-f545a2e6efe4">
+  <img src="https://github.com/user-attachments/assets/10a41195-7704-419e-b429-f545a2e6efe4" alt="Relatório e Anotações"/>
 </a>
 
 <h3> Menu dos Orçamentos </h3>

@@ -1,6 +1,31 @@
 <h1> Prototipação </h1>
-<h3> Tela inicial </h3>
+<h3> Tela Inicial </h3>
 <p> Após a empresa adquirir o serviço FinanceLog, todos os membros do time financeiro, incluindo consultores, gestores e funcionários, receberão um ID único, um e-mail (exemplo: id@financelog.com.br) e uma senha. Ao abrir o programa, haverá um prompt para que a pessoa insira essas credenciais e acesse os serviços. </p>
 <a href="https://github.com/user-attachments/assets/ac96d366-030d-4014-8cc4-7615e9d301b8">
   <img src="https://github.com/user-attachments/assets/ac96d366-030d-4014-8cc4-7615e9d301b8" alt="Login" />
 </a>
+
+<h3> Tela de Autenticação Individual </h3>
+<p> Esta tela representa a autenticação individual de cada usuário no sistema FinanceLog. Cada membro do time financeiro irá criar um PIN de 4 caracteres, que será utilizado para acessar seu perfil pessoal no sistema. Como parte de um software com um nível de segurança robusto, essa tela garante que cada acesso ao perfil seja protegido e exclusivo para cada usuário. </p>
+<a href="https://github.com/user-attachments/assets/1f9e5985-4ef7-4612-bafd-b7145d8813b3">
+  <img src="https://github.com/user-attachments/assets/1f9e5985-4ef7-4612-bafd-b7145d8813b3" alt="Tela Autenticação"/>
+</a>
+
+<h3> Meu Principal </h3>
+<p> Esta tela exibe o menu principal, mostrando a visão que um gestor financeiro de uma empresa X teria. O menu apresenta todas as ações disponíveis de maneira simples e fácil de visualizar, permitindo ao gestor acessar rapidamente as funções e ferramentas necessárias para a gestão financeira da empresa.</p>
+<a href="https://github.com/user-attachments/assets/3dbeaf11-29f6-4abe-bec3-47e305ca3a6f">
+  <img src="https://github.com/user-attachments/assets/3dbeaf11-29f6-4abe-bec3-47e305ca3a6f" alt="Menu Principal"/>
+</a>
+
+<h3> Análise de Gráficos e Relatórios </h3>
+
+<p> </p>
+<a href="https://github.com/user-attachments/assets/697c2f74-f915-4b6c-82de-339dce48c916">
+  <img src="https://github.com/user-attachments/assets/697c2f74-f915-4b6c-82de-339dce48c916" alt="WhatsApp Image 2024-09-12 at 15 28 24"/>
+</a>
+
+
+
+
+
+

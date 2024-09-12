@@ -55,15 +55,19 @@ Quando um consultor cria um orçamento e faz anotações, essas anotações são
 
 <p> Nesta tela, é exibido um painel com todos os chats. O consultor pode se comunicar com todos os gestores financeiros da empresa através dessas conversas. Essa funcionalidade permite discutir possíveis melhorias no setor, fornecer feedbacks e abordar outros tópicos relevantes. A comunicação interna da equipe financeira é facilitada, promovendo uma troca de informações mais eficaz e dinâmica. </P>
 
-<a href="https://github.com/user-attachments/assets/68ab63ab-eb39-4c8e-ab30-bbdb2a347a1d">
-  <img src="https://github.com/user-attachments/assets/68ab63ab-eb39-4c8e-ab30-bbdb2a347a1d" alt="Menu Melhoria"/>
+<a href="https://github.com/user-attachments/assets/b51a8c56-f76a-4465-aa18-23f90387c6d3">
+  <img src="https://github.com/user-attachments/assets/b51a8c56-f76a-4465-aa18-23f90387c6d3" alt="Menu Conversas"/>
 </a>
+
+
 
 <h3> Exemplo Conversas </h3>
 
 <p> </P>
 
 
-<a href="https://github.com/user-attachments/assets/6550c712-fdbe-467f-9036-1f5d2c5a5e6c">
-  <img src="https://github.com/user-attachments/assets/6550c712-fdbe-467f-9036-1f5d2c5a5e6c" alt="Exemplo" width="300" height="200" />
+
+
+<a href="https://github.com/user-attachments/assets/3ed3795b-c50a-46c4-876d-6fe956c7bfc7">
+  <img src="https://github.com/user-attachments/assets/3ed3795b-c50a-46c4-876d-6fe956c7bfc7" alt="Conversas Abertas" />
 </a>

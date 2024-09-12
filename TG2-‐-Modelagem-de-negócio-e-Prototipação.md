@@ -107,7 +107,7 @@ No exemplo mostrado, um relatório geral da equipe foi enviado por outro gestor 
 Isso permite uma comunicação eficaz e a colaboração entre gestores, facilitando a troca de ideias e a resolução de problemas dentro da equipe. O gestor pode salvar suas anotações e revisar o relatório conforme necessário para garantir que a solução proposta seja a mais adequada.</p>
 
 <a href="https://github.com/user-attachments/assets/3100cb51-7bc0-40d0-ac28-18a68c48307e">
-  <img src="https://github.com/user-attachments/assets/3100cb51-7bc0-40d0-ac28-18a68c48307e" alt="Gerenciamento de Relatórios com Anotações" width="300" height="200" />
+  <img src="https://github.com/user-attachments/assets/3100cb51-7bc0-40d0-ac28-18a68c48307e" alt="Gerenciamento de Relatórios com Anotações"/>
 </a>
 
 

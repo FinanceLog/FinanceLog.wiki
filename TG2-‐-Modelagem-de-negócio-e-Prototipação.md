@@ -43,6 +43,13 @@ Quando um consultor cria um orçamento e faz anotações, essas anotações são
   <img src="https://github.com/user-attachments/assets/e9b9f999-2853-4645-9fac-781b1740b3cb" alt="Menu Orçamento" />
 </a>
 
+<h3> Visualização do Orçamento </h3>
+
+<p> Após o gestor abrir o orçamento, ele pode adicionar anotações baseadas em suas interpretações. No entanto, o gestor tem apenas permissão para visualizar o documento e adicionar comentários; ele não pode alterar o conteúdo do orçamento. </P>
+
+<a href="https://github.com/user-attachments/assets/4cc5b56f-7206-4984-9c16-4c25f5e89112">
+  <img src="https://github.com/user-attachments/assets/4cc5b56f-7206-4984-9c16-4c25f5e89112" alt="Visualização do Orçamento"/>
+</a>
 
 
 

@@ -33,6 +33,15 @@
   <img src="https://github.com/user-attachments/assets/8987cd68-fc70-4df8-9ce7-3fb49bc4107b" alt="Novo Gráfico"/>
 </a>
 
+<h3> Menu Orçamento </h3>
+
+<p> Nesta tela, o gestor visualiza os orçamentos preparados pelos consultores. O gestor pode observar o documento e, se necessário, fazer anotações sobre o orçamento, indicando como deseja controlar e melhorar a proposta. Essas anotações são específicas para o gestor e são salvas automaticamente. Durante uma reunião com os consultores para discutir alterações no orçamento, o gestor pode abrir o documento com suas anotações.
+
+Quando um consultor cria um orçamento e faz anotações, essas anotações são automaticamente visíveis para outros gestores e consultores. Se o consultor decidir deletar o documento, a exclusão será aplicada para todos os usuários do sistema, não apenas para o consultor que realizou a ação. Caso o gestor exclua o documento, a alteração será restrita apenas ao seu próprio acesso.</p>
+
+<a href="https://github.com/user-attachments/assets/e9b9f999-2853-4645-9fac-781b1740b3cb">
+  <img src="https://github.com/user-attachments/assets/e9b9f999-2853-4645-9fac-781b1740b3cb" alt="Menu Orçamento" />
+</a>
 
 
 

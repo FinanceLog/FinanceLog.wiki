@@ -17,11 +17,12 @@
   <img src="https://github.com/user-attachments/assets/3dbeaf11-29f6-4abe-bec3-47e305ca3a6f" alt="Menu Principal"/>
 </a>
 
-<h3> Análise de Gráficos e Relatórios </h3>
+<h3> Análise de Gráficos e Relatórios Gerados </h3>
 
-<p> </p>
-<a href="https://github.com/user-attachments/assets/697c2f74-f915-4b6c-82de-339dce48c916">
-  <img src="https://github.com/user-attachments/assets/697c2f74-f915-4b6c-82de-339dce48c916" alt="WhatsApp Image 2024-09-12 at 15 28 24"/>
+<p> Neste menu menor, serão exibidos os gráficos que os funcionários financeiros enviarão para análise dos gestores. Após a análise e o salvamento dos dados pelos gestores, o sistema gerará automaticamente um relatório baseado no gráfico analisado. Esse relatório será então armazenado na aba de gerenciamento de relatórios. </p>
+
+<a href="https://github.com/user-attachments/assets/15555ab3-b49b-4695-8a26-419fd7e90ba9">
+  <img src="https://github.com/user-attachments/assets/15555ab3-b49b-4695-8a26-419fd7e90ba9" alt="WhatsApp Image 2024-09-12 at 15 43 04"/>
 </a>
 
 

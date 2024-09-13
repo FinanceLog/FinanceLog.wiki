@@ -10,11 +10,23 @@
 <p> A modelagem das classes de domínio foi definida com base na análise dos modelos de casos de uso e suas descrições resumidas, que foram criadas durante a etapa do TG1. </p>
 
 <h1> Prototipação </h1>
+<p>Link do protótipo de navegação (Consultor Financeiro) - 
+  <a href="https://www.figma.com/proto/oYeldH27YSjgSI1D2r6MTj/Consultor-financeiro?node-id=1-249&node-type=canvas&t=mVlZCF8azj8TAo8h-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" target="_blank">
+    Acesse o link interativo do protótipo
+  </a>
+</p>
 
-<p>Link do protótipo de navegação (Consulor financeiro) -  </p>
-</p>Link do protótipo de navegação (Gestor financeiro) -  </p>
-</p><br>Link do protótipo de navegação (Funcionário financeiro) -  </p>
+<p>Link do protótipo de navegação (Gestor Financeiro) - 
+  <a href="https://www.figma.com/proto/YSTRPSDCtvGcLjfRfEGaAv/Gestor-Financeiro?t=8gtp1bNmICEXh1WJ-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=37-53&starting-point-node-id=37%3A53" target="_blank">
+    Acesse o link interativo do protótipo
+  </a>
+</p>
 
+<p>Link do protótipo de navegação (Funcionário Financeiro) - 
+  <a href="https://www.figma.com/design/0AXMNzB16eNxEGsrzXRdD7/Funcion%C3%A1rio-financeiro?t=8gtp1bNmICEXh1WJ-0" target="_blank">
+    Acesse o link interativo do protótipo
+  </a>
+</p>
 
 <h3> Tela Inicial </h3>
 

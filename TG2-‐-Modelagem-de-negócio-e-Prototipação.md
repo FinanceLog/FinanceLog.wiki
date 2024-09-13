@@ -23,10 +23,11 @@
 </p>
 
 <p>Link do protótipo de navegação (Funcionário Financeiro) - 
-  <a href="https://www.figma.com/design/0AXMNzB16eNxEGsrzXRdD7/Funcion%C3%A1rio-financeiro?t=8gtp1bNmICEXh1WJ-0" target="_blank">
+  <a href="https://www.figma.com/proto/0AXMNzB16eNxEGsrzXRdD7/Funcion%C3%A1rio-financeiro?node-id=1-249&node-type=canvas&t=yVIkseTVZxeJy2Hj-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" target="_blank">
     Acesse o link interativo do protótipo
   </a>
 </p>
+
 
 <h3> Tela Inicial </h3>
 

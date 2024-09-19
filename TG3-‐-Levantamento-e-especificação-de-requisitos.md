@@ -19,14 +19,22 @@
 
 <h2> Requisitos Funcionais </h2>
 
-<h3> Autenticação de Usuários: </h3>
-<p> O sistema deverá permitir que os usuários se registrem e façam login no sistema. </p>
+<ul>
+    <li>
+        <h3>Autenticação de Usuários:</h3>
+        <p>O sistema deverá permitir que os usuários se registrem e façam login no sistema.</p>
+    </li>
+    <li>
+        <h3>Relatórios Financeiros:</h3>
+        <p>O sistema deve gerar relatórios financeiros detalhados com base nos dados inseridos e deve permitir a geração de gráficos para visualização de dados financeiros.</p>
+    </li>
+    <li>
+        <h3>Personalização:</h3>
+        <p>O sistema deve permitir que as pequenas e médias empresas personalizem campos e categorias de acordo com suas necessidades.</p>
+    </li>
+    <li>
+        <h3>Configuração de Documentos:</h3>
+        <p>O sistema deve permitir que os usuários criem, visualizem, editem e exportem documentos como orçamentos, gráficos e relatórios.</p>
+    </li>
+</ul>
 
-<h3> Relatórios Financeiros: </h3>
-<p> O sistema deve gerar relatórios financeiros detalhados com base nos dados inseridos e deve permitir a geração de gráficos para visualização de dados financeiros. </p>
-
-<h3> Personalização: </h3>
-<p> O sistema deve permitir que as pequenas e médias empresas personalizem campos e categorias de acordo com suas necessidades. </p>
-
-<h3> Configuração de Orçamentos: </h3>
-<p> O sistema deve permitir que os usuários criem, visualizem, editem e excluam orçamentos. </p>

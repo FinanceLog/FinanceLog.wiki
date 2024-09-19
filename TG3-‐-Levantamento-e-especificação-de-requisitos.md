@@ -67,7 +67,7 @@
     </li>
 </ul>
 
-<h3> Regras de Negócio: </h3>
+<h3> Regras de Negócio </h3>
 <table>
     <thead>
         <tr>

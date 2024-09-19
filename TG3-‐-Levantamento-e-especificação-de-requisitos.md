@@ -15,7 +15,7 @@
     </tr>
 </table>
 <h3> Introdução </h3>
-<p> Este documento é o repositório de todos os requisitos do Ponto de Venda não documentados nos casos de uso. </p>
+<p> Este documento é o repositório de todos os requisitos do FinanceLog não documentados nos casos de uso. Desde a parte da segurança essencial do sistema até a usabilidade dele. </p>
 
 <h2> Requisitos Funcionais </h2>
 

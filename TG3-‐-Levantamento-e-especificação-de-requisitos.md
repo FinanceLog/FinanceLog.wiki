@@ -40,20 +40,30 @@
 
 <h2> Requisitos não Funcionais </h2>
 
-<h3> Desempenho: </h3>
+<ul>
+    <li>
+        <h3>Desempenho:</h3>
         <p>O sistema deve ter tempos de resposta rápidos, garantindo que as operações, como geração de relatórios e análises, sejam realizadas em poucos segundos.</p>
+    </li>
+    <li>
+        <h3>Segurança:</h3>
+        <p>O sistema deve garantir a proteção dos dados financeiros através de criptografia e autenticação segura para todos os usuários.</p>
+    </li>
+    <li>
+        <h3>Usabilidade:</h3>
+        <p>A interface do sistema deve ser intuitiva e fácil de usar.</p>
+    </li>
+    <li>
+        <h3>Compatibilidade:</h3>
+        <p>O sistema deve ser compatível com múltiplos dispositivos, incluindo desktops e dispositivos móveis.</p>
+    </li>
+    <li>
+        <h3>Conformidade:</h3>
+        <p>O sistema deve estar em conformidade com todas as regulamentações financeiras e fiscais relevantes, assegurando operações legais e seguras.</p>
+    </li>
+    <li>
+        <h3>Escalabilidade:</h3>
+        <p>O sistema deve ser capaz de suportar um aumento no volume de dados e no número de usuários sem comprometer o desempenho.</p>
+    </li>
+</ul>
 
-<h3> Segurança: </h3>
-        <p> O sistema deve garantir a proteção dos dados financeiros através de criptografia e autenticação segura para todos os usuários. </p>
-
-<h3> Usabilidade: </h3>
-        <p> A interface do sistema deve ser intuitiva e fácil de usa. </p>
-
-<h3> Compatibilidade: </h3>
-        <p> O sistema deve ser compatível com múltiplos dispositivos, incluindo desktops e dispositivos móveis. </p>  
-
-<h3> Conformidade: </h3>
-        <p> O sistema deve estar em conformidade com todas as regulamentações financeiras e fiscais relevantes, assegurando operações legais e seguras. </p>
-
-<h3> Escalabilidade: </h3>
-        <p> O sistema deve ser capaz de suportar um aumento no volume de dados e no número de usuários sem comprometer o desempenho. </p>

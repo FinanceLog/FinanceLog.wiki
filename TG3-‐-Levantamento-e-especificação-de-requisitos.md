@@ -16,3 +16,5 @@
 </table>
 <h3> Introdução </h3>
 <p> Este documento é o repositório de todos os requisitos do Ponto de Venda não documentados nos casos de uso. </p>
+
+<h2> Requisitos Funcionais </h2>

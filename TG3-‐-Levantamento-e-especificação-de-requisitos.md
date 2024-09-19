@@ -1,1 +1,18 @@
-tg3
+<h1> Especificação Suplementar </h1>
+<h2> Histórico de revisões </h2>
+<table style="width: 100%; border-collapse: collapse;">
+    <tr>
+        <th style="text-align: left;">Versões</th>
+        <th style="text-align: left;">Data</th>
+        <th style="text-align: left;">Descrição</th>
+        <th style="text-align: left;">Autor</th>
+    </tr>
+    <tr>
+        <td style="text-align: left;">Minuta da concepção</td>
+        <td style="text-align: left;">18/09/2024</td>
+        <td style="text-align: left;">Primeira minuta. A ser refinada, principalmente durante a elaboração.</td>
+        <td style="text-align: left;">Beatriz</td>
+    </tr>
+</table>
+<h3> Introdução </h3>
+<p> Este documento é o repositório de todos os requisitos do Ponto de Venda não documentados nos casos de uso. </p>

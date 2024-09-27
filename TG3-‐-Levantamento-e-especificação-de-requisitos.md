@@ -80,25 +80,25 @@
     <tbody>
         <tr>
             <td>1</td>
-            <td>Cada usuário pode personalizar campos de acordo com suas necessidades.</td>
+            <td>Os usuários devem ter a capacidade de personalizar campos de acordo com suas necessidades específicas.</td>
             <td>Alta. Para atender diferentes tipos de empresas.</td>
             <td>Política de Personalização do Sistema</td>
         </tr>
         <tr>
             <td>2</td>
-            <td>O sistema deve permitir a geração de relatórios financeiros detalhados.</td>
+            <td>Os analistas devem poder gerar relatórios financeiros detalhados que atendam às necessidades de gestão.</td>
             <td>Baixa. Requisito essencial para a funcionalidade.</td>
             <td>Requisitos Funcionais do FinanceLog</td>
         </tr>
         <tr>
             <td>3</td>
-            <td>O acesso aos dados financeiros deve ser protegido por autenticação segura.</td>
+            <td>Todos os acessos aos dados financeiros devem ser realizados mediante autenticação segura para proteger informações sensíveis.</td>
             <td>Baixa. Para garantir a segurança dos dados.</td>
             <td>Política de Segurança da Informação</td>
         </tr>
         <tr>
             <td>4</td>
-            <td>O sistema deve ser exclusivamente destinado a pequenas e médias empresas.</td>
+            <td>O sistema deve atender exclusivamente pequenas e médias empresas, focando em suas necessidades específicas.</td>
             <td>Média. Para garantir foco nas necessidades do público-alvo.</td>
             <td>Diretrizes de Acesso do Sistema</td>
         </tr>

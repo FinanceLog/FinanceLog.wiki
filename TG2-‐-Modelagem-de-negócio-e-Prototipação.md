@@ -1,7 +1,9 @@
 <h1> Modelo de Domínio </h1>
 <h2> Modelagem de domínio do projeto </h2>
 
-
+<a href="https://github.com/user-attachments/assets/a71f1636-7091-4390-9e5d-13663fb30f88">
+  <img src="https://github.com/user-attachments/assets/a71f1636-7091-4390-9e5d-13663fb30f88" alt="Modelo Dominio" style="width: 300px; height: auto;"/>
+</a>
 
 <h2> Descrição de como a modelagem foi realizada </h2>
 

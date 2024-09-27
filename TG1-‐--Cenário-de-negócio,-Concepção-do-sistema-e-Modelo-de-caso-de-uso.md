@@ -45,11 +45,6 @@ Nesse cenário não teria um fluxo alternativo, apenas um fluxo de exceção.
 <img src="https://github.com/user-attachments/assets/f5ad17f3-e29f-4587-a9be-ede38cf63405" alt="FluxoExceção" style="max-width: 100%; height: auto;">
 
 <h3> 4️⃣ Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1: </h3>
-<h3> Caso de uso UML - Consultor financeiro: </h3>
-<img src="https://github.com/user-attachments/assets/e3e6eaf9-f362-4c0a-a471-e9f0545924ef" alt="CasoUsoConsultorFinanceiro" style="width: 150px; height: auto;">
+<h3> Caso de uso UML: </h3>
+<img src="https://github.com/user-attachments/assets/35c149a4-3525-41a6-9a2b-6fd76bc7fd05" alt="ConsultoFinaceiro_CasoUso" style="width: 300px; height: auto;">
 
-<h3> Caso de uso UML - Gestor financeiro: </h3>
-<img src="https://github.com/user-attachments/assets/335696a5-be54-40ab-8798-ed1d7c6a9a3c" alt="CasoUsoGestor" style="width: 150px; height: auto;">
-
-<h3> Caso de uso UML - Funcionário financeiro: </h3>
-<img src="https://github.com/user-attachments/assets/ffa28448-b414-4f33-905f-26b2acb94130" alt="CasoUsoFuncionarioFinanceiro" style="width: 150px; height: auto;">

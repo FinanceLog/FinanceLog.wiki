@@ -24,9 +24,7 @@
 
 <p><strong>Exemplo de Funcionamento:</strong> O usuário solicita um relatório detalhado de despesas por categoria no último trimestre. O <strong>GerenciadorGeralSistema</strong> coleta os dados do SGDB e os encaminha ao <strong>RelatorioAnalise</strong>, que os organiza e exibe em um formato gráfico e tabular.</p>
 
-<p><strong><u>Integração</u></strong>: Este componente garante que o sistema possa se comunicar com ferramentas financeiras externas, como ERPs, CRMs ou sistemas bancários. Ele simplifica a sincronização de dados, garantindo que as informações estejam sempre atualizadas entre os sistemas integrados.</p>
-
-<p>A integração é feita com o suporte do <strong>GerenciadorGeralSistema</strong>, que coordena o tráfego de dados entre os sistemas externos e o banco de dados, além de assegurar que os protocolos de segurança sejam seguidos.</p>
+<p><strong><u>Integração</u></strong>: Este componente garante que o sistema possa se comunicar com ferramentas financeiras externas, como ERPs, CRMs ou sistemas bancários. Ele simplifica a sincronização de dados, garantindo que as informações estejam sempre atualizadas entre os sistemas integrados. A integração é feita com o suporte do <strong>GerenciadorGeralSistema</strong>, que coordena o tráfego de dados entre os sistemas externos e o banco de dados, além de assegurar que os protocolos de segurança sejam seguidos.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> O componente de Integração importa dados de um sistema ERP externo. O <strong>GerenciadorGeralSistema</strong> valida e processa as informações, armazenando-as no SGDB para acesso posterior pelos outros componentes.</p>
 

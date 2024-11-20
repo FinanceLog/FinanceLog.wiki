@@ -6,9 +6,7 @@
 
 <h2> Camada de Apresentação </h2>
 
-<p><strong><u>Interface de Usuário (UI)</u></strong>: Responsável por exibir as informações e receber entradas do usuário. Este componente oferece uma interface visual que permite ao usuário interagir com o sistema, realizar ações como consultar dados, modificar configurações, visualizar relatórios, e personalizar a interface conforme as preferências individuais.</p>
-
-<p>A Interface de Usuário (UI) também inclui o componente de Personalização, permitindo que o usuário altere a aparência do sistema, ajuste a disposição dos elementos, configure a visualização de relatórios, e defina outras preferências de uso.</p>
+<p><strong><u>Interface de Usuário (UI)</u></strong>: Responsável por exibir as informações e receber entradas do usuário. Este componente oferece uma interface visual que permite ao usuário interagir com o sistema, realizar ações como consultar dados, modificar configurações, visualizar relatórios, e personalizar a interface conforme as preferências individuais.A Interface de Usuário (UI) também inclui o componente de Personalização, permitindo que o usuário altere a aparência do sistema, ajuste a disposição dos elementos, configure a visualização de relatórios, e defina outras preferências de uso.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> O usuário entra na interface do sistema e escolhe personalizar o layout da página inicial, adicionando novos widgets de informações. A UI coleta essas configurações e as aplica em tempo real, permitindo que o usuário veja imediatamente as mudanças.</p>
 
@@ -18,13 +16,11 @@
 
 <h2> Camada de Negócios </h2>
 
-<p><strong><u>Segurança do Sistema (SegurançaSistema)</u></strong>: Responsável por proteger o sistema contra acessos não autorizados e garantir a segurança dos dados. Ele emprega autenticação multifatorial, criptografia de ponta a ponta e monitoramento constante para garantir que os dados sensíveis estejam protegidos. Além disso, o <strong>SegurançaSistema</strong> não opera de forma isolada, sendo diretamente gerenciado pelo <strong>GerenciadorGeralSistema</strong>, que centraliza os protocolos de segurança. Com isso, a comunicação entre os componentes é controlada, minimizando os riscos de exposição a vulnerabilidades.</p>
+<p><strong><u>Segurança do Sistema (SegurançaSistema)</u></strong>: Responsável por proteger o sistema contra acessos não autorizados e garantir a segurança dos dados. Ele emprega autenticação multifatorial, criptografia de ponta a ponta e monitoramento constante para garantir que os dados sensíveis estejam protegidos. Além disso, o <strong>SegurançaSistema</strong> não opera de forma isolada, sendo diretamente gerenciado pelo GerenciadorGeralSistema, que centraliza os protocolos de segurança. Com isso, a comunicação entre os componentes é controlada, minimizando os riscos de exposição a vulnerabilidades.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> Quando um usuário tenta acessar o sistema, suas credenciais são verificadas por este componente, que também autentica as permissões associadas a seu perfil antes de liberar qualquer funcionalidade.</p>
 
-<p><strong><u>Relatórios e Análise (RelatorioAnalise)</u></strong>: Este componente processa dados e os transforma em relatórios detalhados e análises visuais. Ele gera gráficos e relatórios com base nas informações extraídas do banco de dados, permitindo ao usuário personalizar e filtrar os dados conforme suas necessidades.</p>
-
-<p>Os dados necessários para a análise são acessados de forma indireta, por meio do <strong>GerenciadorGeralSistema</strong>, garantindo consistência e segurança. Este componente nunca interage diretamente com o banco de dados.</p>
+<p><strong><u>Relatórios e Análise (RelatorioAnalise)</u></strong>: Este componente processa dados e os transforma em relatórios detalhados e análises visuais. Ele gera gráficos e relatórios com base nas informações extraídas do banco de dados, permitindo ao usuário personalizar e filtrar os dados conforme suas necessidades. Os dados necessários para a análise são acessados de forma indireta, por meio do <strong>GerenciadorGeralSistema</strong>, garantindo consistência e segurança. Este componente nunca interage diretamente com o banco de dados.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> O usuário solicita um relatório detalhado de despesas por categoria no último trimestre. O <strong>GerenciadorGeralSistema</strong> coleta os dados do SGDB e os encaminha ao <strong>RelatorioAnalise</strong>, que os organiza e exibe em um formato gráfico e tabular.</p>
 

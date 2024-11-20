@@ -6,7 +6,7 @@
 
 <h2> Camada de Apresentação </h2>
 
-<p><strong><u>Interface de Usuário (UI)</u></strong>: Responsável por exibir as informações e receber entradas do usuário. Este componente oferece uma interface visual que permite ao usuário interagir com o sistema, realizar ações como consultar dados, modificar configurações, visualizar relatórios, e personalizar a interface conforme as preferências individuais.A Interface de Usuário (UI) também inclui o componente de Personalização, permitindo que o usuário altere a aparência do sistema, ajuste a disposição dos elementos, configure a visualização de relatórios, e defina outras preferências de uso.</p>
+<p><strong><u>Interface de Usuário (UI)</u></strong>: Responsável por exibir as informações e receber entradas do usuário. Este componente oferece uma interface visual que permite ao usuário interagir com o sistema, realizar ações como consultar dados, modificar configurações, visualizar relatórios, e personalizar a interface conforme as preferências individuais. A Interface de Usuário (UI) também inclui o componente de Personalização, permitindo que o usuário altere a aparência do sistema, ajuste a disposição dos elementos, configure a visualização de relatórios, e defina outras preferências de uso.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> O usuário entra na interface do sistema e escolhe personalizar o layout da página inicial, adicionando novos widgets de informações. A UI coleta essas configurações e as aplica em tempo real, permitindo que o usuário veja imediatamente as mudanças.</p>
 
@@ -24,9 +24,9 @@
 
 <p><strong>Exemplo de Funcionamento:</strong> O usuário solicita um relatório detalhado de despesas por categoria no último trimestre. O <strong>GerenciadorGeralSistema</strong> coleta os dados do SGDB e os encaminha ao <strong>RelatorioAnalise</strong>, que os organiza e exibe em um formato gráfico e tabular.</p>
 
-<p><strong><u>Integração</u></strong>: Este componente garante que o sistema possa se comunicar com ferramentas financeiras externas, como ERPs, CRMs ou sistemas bancários. Ele simplifica a sincronização de dados, garantindo que as informações estejam sempre atualizadas entre os sistemas integrados. A integração é feita com o suporte do <strong>GerenciadorGeralSistema</strong>, que coordena o tráfego de dados entre os sistemas externos e o banco de dados, além de assegurar que os protocolos de segurança sejam seguidos.</p>
+<p><strong><u>Integração</u></strong>: Este componente garante que o sistema possa se comunicar com ferramentas financeiras externas, como Excel. Ele simplifica a sincronização de dados, garantindo que as informações estejam sempre atualizadas entre os sistemas integrados. A integração é feita com o suporte do <strong>GerenciadorGeralSistema</strong>, que coordena o tráfego de dados entre os sistemas externos e o banco de dados, além de assegurar que os protocolos de segurança sejam seguidos.</p>
 
-<p><strong>Exemplo de Funcionamento:</strong> O componente de Integração importa dados de um sistema ERP externo. O <strong>GerenciadorGeralSistema</strong> valida e processa as informações, armazenando-as no SGDB para acesso posterior pelos outros componentes.</p>
+<p><strong>Exemplo de Funcionamento:</strong> O componente de Integração importa dados de um arquivo Excel. O <strong>GerenciadorGeralSistema</strong> valida e processa as informações, armazenando-as no SGDB para acesso posterior pelos outros componentes.</p>
 
 <h2> Camada de Acesso a Dados </h2>
 
@@ -37,4 +37,3 @@
 <p><strong><u>Backup SGDB</u></strong>: Este componente é responsável pela realização de backups regulares do SGDB, garantindo a segurança dos dados contra falhas ou perdas. Ele mantém cópias de segurança tanto locais quanto na nuvem, oferecendo maior proteção.</p>
 
 <p><strong>Exemplo de Funcionamento:</strong> Após uma transação financeira importante, o <strong>GerenciadorGeralSistema</strong> aciona o Backup SGDB para salvar uma cópia do SGDB atualizado, protegendo contra falhas no sistema.</p>
-

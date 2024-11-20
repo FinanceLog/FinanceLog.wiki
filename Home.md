@@ -18,9 +18,8 @@ O **FinanceLog** foi criado para exemplificar e aplicar os conceitos de planejam
 2. [TG2 ‐ Modelagem de negócio e Prototipação](https://github.com/FinanceLog/FinanceLog/wiki/TG2-%E2%80%90-Modelagem-de-neg%C3%B3cio-e-Prototipa%C3%A7%C3%A3o)
 3. [TG3 ‐ Levantamento e especificação de requisitos](https://github.com/FinanceLog/FinanceLog/wiki/TG3-%E2%80%90-Levantamento-e-especifica%C3%A7%C3%A3o-de-requisitos)
 4. [TG4 ‐ Modelos de interação com aplicação de padrões GRASP](https://github.com/FinanceLog/FinanceLog/wiki/TG4-%E2%80%90-Modelos-de-intera%C3%A7%C3%A3o-com-aplica%C3%A7%C3%A3o-de-padr%C3%B5es-GRASP)
-
 5. [TG5 - Modularização ‐ Diagrama de componentes ](https://github.com/FinanceLog/FinanceLog/wiki/TG5-%E2%80%90-Modulariza%C3%A7%C3%A3o-%E2%80%90-Diagrama-de-componentes)
-
+6. [TG6 - Descrição da arquitetura do sistema](https://github.com/FinanceLog/FinanceLog/wiki/TG6-%E2%80%90-Descri%C3%A7%C3%A3o-da-arquitetura-do-sistema)
 
 
 
